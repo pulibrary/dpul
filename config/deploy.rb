@@ -74,17 +74,17 @@ namespace :deploy do
     end
   end
 
-  desc 'Run rake yarn install'
-  task :yarn_install do
+  desc 'Run rake pnpm install'
+  task :pnpm_install do
     on roles(:web) do
       within release_path do
-        execute("cd #{release_path} && yarn install")
+        execute("cd #{release_path} && pnpm install")
       end
     end
   end
 end
 
-before "deploy:assets:precompile", "deploy:yarn_install"
+before "deploy:assets:precompile", "deploy:pnpm_install"
 
 after 'deploy:reverted', 'sneakers:restart'
 after 'deploy:published', 'sneakers:restart'
