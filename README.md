@@ -98,3 +98,11 @@ have been removed from the collection.
 ```
 ssh pulsys@dpul-staging1 'sudo service nginx stop' && bundle exec cap staging replicate:to_staging && ssh pulsys@dpul-staging1 'sudo service nginx start'
 ```
+
+## Docker 
+
+We need a Sidekiq Pro credential to build, so to build locally:
+
+```
+BUNDLE_GEMS__CONTRIBSYS__COM=$(bundle config get --parseable gems.contribsys.com | cut -d= -f2-) docker build --secret id=BUNDLE_GEMS__CONTRIBSYS__COM,env=BUNDLE_GEMS__CONTRIBSYS__COM .
+```

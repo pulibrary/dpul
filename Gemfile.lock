@@ -282,6 +282,7 @@ GEM
       net-http (~> 0.5)
     faraday-retry (2.4.0)
       faraday (~> 2.0)
+    ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-arm-linux-gnu)
     ffi (1.17.4-arm-linux-musl)
     ffi (1.17.4-arm64-darwin)
@@ -343,6 +344,9 @@ GEM
     google-protobuf (4.35.1)
       bigdecimal
       rake (~> 13.3)
+    google-protobuf (4.35.1-aarch64-linux-gnu)
+      bigdecimal
+      rake (~> 13.3)
     google-protobuf (4.35.1-arm64-darwin)
       bigdecimal
       rake (~> 13.3)
@@ -374,6 +378,9 @@ GEM
       activesupport (>= 3.0)
       graphql (>= 1.13.0)
     grpc (1.83.0)
+      google-protobuf (>= 3.25, < 5.0)
+      googleapis-common-protos-types (~> 1.0)
+    grpc (1.83.0-aarch64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
     grpc (1.83.0-arm64-darwin)
@@ -495,6 +502,8 @@ GEM
       net-protocol
     net-ssh (7.3.3)
     nio4r (2.7.5)
+    nokogiri (1.19.7-aarch64-linux-gnu)
+      racc (~> 1.4)
     nokogiri (1.19.7-arm-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-arm-linux-musl)
@@ -541,6 +550,7 @@ GEM
       ast (~> 2.4.1)
       racc
     pg (1.7.0)
+    pg (1.7.0-aarch64-linux)
     pg (1.7.0-arm64-darwin)
     pg (1.7.0-x86_64-darwin)
     pg (1.7.0-x86_64-linux)
@@ -776,6 +786,11 @@ GEM
     ssrf_filter (1.5.0)
     string_rtl (0.2.0)
     thor (1.5.0)
+    thruster (0.1.28)
+    thruster (0.1.28-aarch64-linux)
+    thruster (0.1.28-arm64-darwin)
+    thruster (0.1.28-x86_64-darwin)
+    thruster (0.1.28-x86_64-linux)
     tilt (2.8.0)
     timecop (0.9.11)
     timeout (0.6.1)
@@ -828,6 +843,7 @@ GEM
     zeitwerk (2.8.3)
 
 PLATFORMS
+  aarch64-linux
   arm-linux-gnu
   arm-linux-musl
   arm64-darwin
@@ -910,6 +926,7 @@ DEPENDENCIES
   sprockets-es6
   sshkit (~> 1.18)
   string_rtl
+  thruster
   timecop
   turbolinks
   uglifier (= 4.2.1)
