@@ -1,6 +1,7 @@
 {
   "type": "module",
   "dependencies": {
+    "autoprefixer": "^10.7.0",
     "lux-design-system": "^7.0.0",
     "openseadragon-rails": "^1.0.17",
     "postcss": "^8.4.38",
@@ -20,5 +21,6 @@
   "main": "index.js",
   "repository": "git@github.com:pulibrary/dpul.git",
   "author": "Trey Pendragon <tpendragon@princeton.edu>",
-  "license": "MIT"
+  "license": "MIT",
+  "packageManager": "pnpm@12.22.0"
 }

@@ -29,25 +29,25 @@ jobs:
       - restore_cache:
           keys:
             - dpul-{{ checksum "Gemfile.lock" }}-v1
-            - dpul-yarn-{{ checksum "yarn.lock" }}-v1
-      # Install bundler / yarn
+            - dpul-pnpm-{{ checksum "pnpm-lock.yaml" }}-v1
+      # Install bundler / pnpm
       - run: gem install bundler -v '2.6.9'
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '24.16.0'
       # Install dependencies
       - run: sudo apt-get install libidn11-dev
       - run: bundle config set --local path "vendor/bundle"
       - run: bundle install
       - run:
-          name: Install NPM dependencies via Yarn
-          command: yarn install --frozen-lockfile --ignore-scripts
+          name: Install NPM dependencies via pnpm
+          command: pnpm install --frozen-lockfile --ignore-scripts
       # Cache Dependencies
       - save_cache:
-          name: Save Yarn Package Cache
-          key: dpul-yarn-{{ checksum "yarn.lock" }}-v1
+          name: Save PNPM Package Cache
+          key: dpul-pnpm-{{ checksum "pnpm-lock.yaml" }}-v1
           paths:
-            - ~/.cache/yarn
+            - ~/.local/share/pnpm/store
       - save_cache:
           name: Save bundle cache
           key: dpul-{{ checksum "Gemfile.lock" }}-v1
@@ -106,13 +106,16 @@ jobs:
       # Wait for DB
       - run: dockerize -wait tcp://localhost:5432 -timeout 1m
       - node/install:
-          install-yarn: true
+          install-pnpm: true
           node-version: '24.16.0'
       # Install Bundler
       - run: gem install bundler -v '2.6.9'
       # Bundle install dependencies
       - run: bundle config set --local path "vendor/bundle"
       - run: bundle install
+      - run:
+          name: Install NPM dependencies via pnpm
+          command: pnpm install --frozen-lockfile --ignore-scripts
       - run:
           name: Load config into solr
           command: |
