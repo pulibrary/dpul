@@ -28,6 +28,7 @@ set :linked_dirs, fetch(:linked_dirs, []).push('log', 'vendor/bundle', 'public/u
 
 # Default value for default_env is {}
 # set :default_env, { path: "/opt/ruby/bin:$PATH" }
+set :default_env, { "VITE_RUBY_SKIP_ASSETS_PRECOMPILE_INSTALL" => "true" }
 
 # Default value for keep_releases is 5
 # set :keep_releases, 5
@@ -78,7 +79,7 @@ namespace :deploy do
   task :pnpm_install do
     on roles(:web) do
       within release_path do
-        execute("cd #{release_path} && pnpm install")
+        execute("cd #{release_path} && corepack pnpm install --frozen-lockfile")
       end
     end
   end
