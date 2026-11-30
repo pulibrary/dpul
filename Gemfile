@@ -7,7 +7,7 @@ source "https://gems.contribsys.com/" do
 end
 
 gem "acts-as-taggable-on", "~> 13.0"
-gem "blacklight", "~> 7.42"
+gem "blacklight", "~> 7.43"
 gem "blacklight-gallery", "~> 4.7"
 gem "blacklight-oembed"
 gem "blacklight-spotlight", github: "pulibrary/spotlight", branch: "main"
