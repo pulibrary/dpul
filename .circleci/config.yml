@@ -114,6 +114,9 @@ jobs:
       - run: bundle config set --local path "vendor/bundle"
       - run: bundle install
       - run:
+          name: Install NPM dependencies via pnpm
+          command: pnpm install --frozen-lockfile --ignore-scripts
+      - run:
           name: Load config into solr
           command: |
             cd ~/dpul/solr/config
