@@ -1,7 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.23.0/.schema/devbox.schema.json",
   "packages": [
-    "ruby@4.0.10"
+    "ruby@4.0.10",
+    "lastpass-cli@1.6.2"
   ],
   "env": {
     "GEM_HOME": "$DEVBOX_PROJECT_ROOT/.gem",
@@ -11,10 +12,11 @@
     "init_hook": [
       "export PATH=$(echo \"$PATH\" | tr ':' '\\n' | grep -v '\\.asdf/shims' | tr '\\n' ':' | sed 's/:$//')",
       "echo \"DPUL: ruby $(ruby -e 'print RUBY_VERSION')\"",
-      "echo 'Run \"devbox run setup\" to install gems, then \"devbox run deploy-staging\" or \"devbox run deploy-production\".'"
+      "echo 'Run \"lpass login <your-email>\" then \"devbox run setup\" to install gems; deploy with \"devbox run deploy-staging\" or \"devbox run deploy-production\".'"
     ],
     "scripts": {
       "setup": [
+        "if bundle config get gems.contribsys.com | grep -q \"Set for\"; then echo \"Sidekiq Pro credentials already configured.\"; elif lpass status -q; then ./bin/setup_keys; else echo \"Not logged in to LastPass. Run: devbox run lpass login <your-email>, then re-run devbox run setup.\"; exit 1; fi",
         "bundle install"
       ],
       "deploy-staging": [
@@ -26,7 +28,8 @@
       "versions": [
         "ruby --version",
         "gem --version",
-        "bundle --version"
+        "bundle --version",
+        "lpass --version"
       ],
       "clean": [
         "rm -rf .gem .devbox"

@@ -10,6 +10,7 @@
 # server 'db.example.com', user: 'deploy', roles: %w{db}
 server "dpul-prod1.princeton.edu", user: "deploy", roles: %w(app db web worker)
 server "dpul-prod2.princeton.edu", user: "deploy", roles: %w(app web worker)
+server "dpul-prod3.princeton.edu", user: "deploy", roles: %w(app web worker)
 set :deploy_to, "/opt/dpul"
 
 # role-based syntax
