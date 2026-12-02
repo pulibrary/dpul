@@ -22,5 +22,5 @@
   "repository": "git@github.com:pulibrary/dpul.git",
   "author": "Trey Pendragon <tpendragon@princeton.edu>",
   "license": "MIT",
-  "packageManager": "pnpm@12.22.0"
+  "packageManager": "pnpm@12.24.0"
 }
