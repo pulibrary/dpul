@@ -84,22 +84,16 @@ created, updated, or deleted.
 
 ## Deploying with Devbox
 
-[Devbox](https://www.jetify.com/devbox) provides the Ruby version needed to
-install gems and run Capistrano, with no asdf required.
-
-`sidekiq-pro` is installed from a private gem server. Devbox includes the
-LastPass CLI, and `devbox run setup` runs `bin/setup_keys` to fetch the
-Sidekiq Pro credentials from LastPass. Log in to LastPass first:
+[Devbox](https://www.jetify.com/devbox) provides Ruby and the LastPass CLI.
+Gems install into `./.gem`.
 
 ```text
-devbox run lpass login <your-email>
-devbox run setup              # fetch keys, then bundle install (gems go in ./.gem)
-devbox run deploy-staging     # bundle exec cap staging deploy
-devbox run deploy-production  # bundle exec cap production deploy
+devbox shell
+lpass login <your-email>
+./bin/setup_keys
+bundle install
+bundle exec cap staging deploy
 ```
-
-To deploy a branch, run `BRANCH=<branch> devbox run deploy-staging`. Use
-`devbox shell` for an interactive shell with the same environment.
 
 ## Reindexing production or staging
 
