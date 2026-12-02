@@ -50,22 +50,24 @@ bundle exec rspec
 If vite_ruby autoBuild isn't working, some of the js-dependent feature specs will fail. You can run `bin/vite dev --mode=test` to get them to pass.
 
 ## Running in Development
-1. Run each of the services listed below in its own terminal as necessary. 
+
+1. Run each of the services listed below in its own terminal as necessary.
+
     ```sh
     backend: bin/rails s
     frontend: bin/vite dev
     sidekiq: bundle exec sidekiq
     ```
+
 1. Access DPUL at <http://localhost:3000/>
 
-
-### Importing Development Data:
+### Importing Development Data
 
 1. Log in once via CAS
 2. Run `rake dpul:site_admin`
 3. Click "Create a New Collection"
 4. Select a small collection and hit "Save"
-  - To find a small collection: go to Figgy, submit a blank search, open the facet collection and click 'more', and page to the low-count collections
+  * To find a small collection: go to Figgy, submit a blank search, open the facet collection and click 'more', and page to the low-count collections
 5. Either wait for a solr commit or manually commit in the rails console with
    `Blacklight.default_index.connection.commit`
 
@@ -80,7 +82,21 @@ following:
 This will subscribe to the events and update the DPUL records when they're
 created, updated, or deleted.
 
+## Deploying with Devbox
+
+[Devbox](https://www.jetify.com/devbox) provides Ruby and the LastPass CLI.
+Gems install into `./.gem`.
+
+```text
+devbox shell
+lpass login <your-email>
+./bin/setup_keys
+bundle install
+bundle exec cap staging deploy
+```
+
 ## Reindexing production or staging
+
 To ensure production or staging indexes are up to date:
 
 1. ssh as the deploy user
@@ -95,6 +111,6 @@ have been removed from the collection.
 
 * Note it will default to today's backups unless you supply an env var like `DATE=2021-10-21`
 
-```
+```text
 ssh pulsys@dpul-staging1 'sudo service nginx stop' && bundle exec cap staging replicate:to_staging && ssh pulsys@dpul-staging1 'sudo service nginx start'
 ```

@@ -1,0 +1,98 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "github:NixOS/nixpkgs/nixpkgs-unstable": {
+      "last_modified": "2026-11-30T15:28:41Z",
+      "resolved": "github:NixOS/nixpkgs/19160084b0cc42000496021458929aa1b5c34f81?lastModified=1796052521"
+    },
+    "ruby@4.0.10": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "plugin_version": "0.0.2",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#ruby_4_0",
+      "source": "devbox-search",
+      "version": "4.0.10",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/6lh3yrmzvm7sy0da473k88ywrkgwh0v5-ruby-4.0.10",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/k59zg02bqrk533jbjww5cc0zgcxr418x-ruby-4.0.10-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/6lh3yrmzvm7sy0da473k88ywrkgwh0v5-ruby-4.0.10"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/k5iadjqzhvajlxfcq4hz7b1psasq200q-ruby-4.0.10",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/v2y16bvnm5ng8g50j83ypsvq2ldyz4ym-ruby-4.0.10-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/k5iadjqzhvajlxfcq4hz7b1psasq200q-ruby-4.0.10"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/lnirz0m0vw04ywy6ys5a1y5i5jsspq7n-ruby-4.0.10",
+              "default": true
+            },
+            {
+              "name": "devdoc",
+              "path": "/nix/store/mr1lc02zfb4m43rb7m5aaj88b8j99jn5-ruby-4.0.10-devdoc"
+            }
+          ],
+          "store_path": "/nix/store/lnirz0m0vw04ywy6ys5a1y5i5jsspq7n-ruby-4.0.10"
+        }
+      }
+    },
+    "lastpass-cli@1.6.2": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#lastpass-cli",
+      "source": "devbox-search",
+      "version": "1.6.2",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/va8l0yqpd8bgyrxkm7h4ilbjz3g6crf9-lastpass-cli-1.6.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/va8l0yqpd8bgyrxkm7h4ilbjz3g6crf9-lastpass-cli-1.6.2"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/b93jmw8wldj7kw2avzkxli4ld4a72v71-lastpass-cli-1.6.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/b93jmw8wldj7kw2avzkxli4ld4a72v71-lastpass-cli-1.6.2"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xqnq1aqa31z5zxfr9bf73fsw39s9x4k5-lastpass-cli-1.6.2",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/xqnq1aqa31z5zxfr9bf73fsw39s9x4k5-lastpass-cli-1.6.2"
+        }
+      }
+    }
+  }
+}
