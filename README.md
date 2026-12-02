@@ -80,6 +80,28 @@ following:
 This will subscribe to the events and update the DPUL records when they're
 created, updated, or deleted.
 
+## Deploying with Devbox
+[Devbox](https://www.jetify.com/devbox) provides the Ruby version needed to
+install gems and run Capistrano, with no asdf required.
+
+`sidekiq-pro` is installed from a private gem server, so set your Sidekiq Pro
+credentials once before you install gems:
+
+```
+bundle config set --global gems.contribsys.com <username>:<password>
+```
+
+Then:
+
+```
+devbox run setup              # bundle install (gems go in ./.gem)
+devbox run deploy-staging     # bundle exec cap staging deploy
+devbox run deploy-production  # bundle exec cap production deploy
+```
+
+To deploy a branch, run `BRANCH=<branch> devbox run deploy-staging`. Use
+`devbox shell` for an interactive shell with the same environment.
+
 ## Reindexing production or staging
 To ensure production or staging indexes are up to date:
 
