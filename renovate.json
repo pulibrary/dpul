@@ -42,6 +42,15 @@
         "patch"
       ],
       "automerge": true
+    },
+    {
+      "matchPackageNames": [
+        "vite_rails",
+        "vite_ruby",
+        "vite-plugin-ruby"
+      ],
+      "groupName": "vite ruby",
+      "rangeStrategy": "bump"
     }
   ],
   "customManagers": [

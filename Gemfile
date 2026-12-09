@@ -17,7 +17,7 @@ gem "carrierwave", "~> 2.2.1"
 gem "dalli"
 gem "devise", "~> 5.0.4"
 gem "devise-guests", "~> 0.8"
-gem "devise_invitable"
+gem "devise_invitable", "~> 2.0"
 gem "faraday", ">= 1"
 gem "faraday-follow_redirects"
 gem "google-cloud-storage", group: :staging
@@ -66,6 +66,7 @@ gem "turbolinks"
 gem "uglifier", "4.2.1"
 gem "view_component", "3.24.0"
 gem "vite_rails"
+gem "vite_ruby"
 
 group :development, :test do
   gem "bcrypt_pbkdf"
