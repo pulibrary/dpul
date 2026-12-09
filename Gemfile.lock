@@ -925,6 +925,7 @@ DEPENDENCIES
   uglifier (= 4.2.1)
   view_component (= 3.24.0)
   vite_rails
+  vite_ruby
   web-console (~> 4.0)
   webmock
 

@@ -66,6 +66,7 @@ gem "turbolinks"
 gem "uglifier", "4.2.1"
 gem "view_component", "3.24.0"
 gem "vite_rails"
+gem "vite_ruby"
 
 group :development, :test do
   gem "bcrypt_pbkdf"
