@@ -220,7 +220,7 @@ importers:
         specifier: ^8.0.0
         version: 8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(terser@5.51.4)
       vite-plugin-ruby:
-        specifier: ^5.2.5
+        specifier: ^5.2.6
         version: 5.2.6(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(terser@5.51.4))
 
 packages:
