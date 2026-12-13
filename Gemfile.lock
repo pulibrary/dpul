@@ -48,7 +48,7 @@ GEM
 GEM
   remote: https://rubygems.org/
   specs:
-    action_text-trix (2.1.19)
+    action_text-trix (2.1.20)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -168,7 +168,7 @@ GEM
     blacklight-gallery (4.9.0)
       blacklight (>= 7.17, < 9)
       rails (>= 6.1, < 9)
-    blacklight-oembed (1.5.0)
+    blacklight-oembed (1.6.0)
       blacklight (>= 7.25, < 10)
       rails
       ruby-oembed
@@ -260,7 +260,7 @@ GEM
     diff-lcs (1.6.2)
     digest-crc (0.7.0)
       rake (>= 12.0.0, < 14.0.0)
-    drb (2.2.3)
+    drb (2.3.0)
     dry-cli (1.4.1)
     dumb_delegator (1.1.0)
     ed25519 (1.4.0)
@@ -553,11 +553,11 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0-arm-linux-gnu)
-    prism (2.1.0-arm-linux-musl)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.2.0-arm-linux-gnu)
+    prism (2.2.0-arm-linux-musl)
+    prism (2.2.0-arm64-darwin)
+    prism (2.2.0-x86_64-darwin)
+    prism (2.2.0-x86_64-linux-gnu)
     pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -569,7 +569,7 @@ GEM
       pry (>= 0.13.0)
     pstore (0.3.0)
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
