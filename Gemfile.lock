@@ -234,7 +234,7 @@ GEM
       rexml
     crass (1.0.9)
     csv (3.3.7)
-    dalli (5.5.0)
+    dalli (5.5.1)
       logger
     database_cleaner (2.1.0)
       database_cleaner-active_record (>= 2, < 3)
@@ -519,7 +519,7 @@ GEM
       rack (>= 1.2, < 4)
       snaky_hash (~> 2.0, >= 2.0.9)
       version_gem (~> 1.1, >= 1.1.17)
-    omniauth (2.4.2)
+    omniauth (2.4.3)
       hashie (>= 3.5.2)
       logger
       rack (>= 2.2.8)
