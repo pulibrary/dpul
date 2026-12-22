@@ -130,6 +130,8 @@ describe ApplicationHelper, type: :helper do
     let(:config_url) { "https://figgy.princeton.edu/viewer/exhibit/config?manifest=#{manifest_url}" }
 
     before do
+      allow(Pomegranate.config).to receive(:[]).and_call_original
+      allow(Pomegranate.config).to receive(:[]).with("external_universal_viewer_url").and_return("https://figgy.princeton.edu/viewer")
       allow(document).to receive(:manifest).and_return(manifest_url)
       assign(:document, document)
     end
