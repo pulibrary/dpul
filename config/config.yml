@@ -13,6 +13,9 @@ development:
 test:
   <<: *defaults
   all_collection_manifest_url: "https://hydra-dev.princeton.edu/iiif/collections"
+  # Inline stub so feature tests don't load the live Figgy viewer in CI
+  # and so that wcag tests don't fail.
+  external_universal_viewer_url: "data:text/html,<html lang='en'><title>Stub viewer</title><main><h1>Stub viewer</h1></main></html>"
 
 production:
   <<: *defaults
