@@ -495,15 +495,15 @@ GEM
       logger
       openssl (>= 3.2.0)
     nio4r (2.8.1)
-    nokogiri (1.19.8-arm-linux-gnu)
+    nokogiri (1.20.0-arm-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.8-arm-linux-musl)
+    nokogiri (1.20.0-arm-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.19.8-arm64-darwin)
+    nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.8-x86_64-darwin)
+    nokogiri (1.20.0-x86_64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.8-x86_64-linux-gnu)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
     oauth2 (2.1.0)
       anonymous_loader (~> 0.1, >= 0.1.5)
@@ -880,7 +880,7 @@ DEPENDENCIES
   kicks
   multi_json
   net-smtp
-  nokogiri (~> 1.19.1)
+  nokogiri (~> 1.20.0)
   omniauth (> 1.0.0)
   omniauth-cas
   omniauth-rails_csrf_protection
