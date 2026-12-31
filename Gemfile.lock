@@ -637,7 +637,7 @@ GEM
       redis-client (= 0.31.0)
     redis-client (0.31.0)
       connection_pool
-    redis-namespace (2.0.0)
+    redis-namespace (2.0.1)
       redis (>= 4)
     regexp_parser (2.13.4)
     reline (0.8.0)
