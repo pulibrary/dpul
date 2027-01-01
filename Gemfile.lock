@@ -254,9 +254,9 @@ GEM
       warden (~> 1.2.3)
     devise-guests (0.8.3)
       devise
-    devise_invitable (2.0.14)
-      actionmailer (>= 5.0)
-      devise (>= 4.6)
+    devise_invitable (3.1.2)
+      actionmailer (>= 7.0)
+      devise (>= 5.0)
     diff-lcs (1.6.2)
     digest-crc (0.7.0)
       rake (>= 12.0.0, < 14.0.0)
@@ -622,7 +622,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.4.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
@@ -833,7 +833,7 @@ GEM
     websocket-extensions (0.3.0)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   arm-linux-gnu
@@ -864,7 +864,7 @@ DEPENDENCIES
   database_cleaner
   devise (~> 5.0.4)
   devise-guests (~> 0.8)
-  devise_invitable (~> 2.0)
+  devise_invitable (~> 3.0)
   ed25519
   factory_bot_rails
   faraday (>= 1)
